@@ -1,0 +1,218 @@
+* {
+  margin: 0%;
+  box-sizing: border-box;
+}
+.main_div {
+  max-width: 1440px;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.second_div {
+  max-width: 483px;
+  width: 100%;
+  height: 100%;
+
+  background-color: rgba(33, 9, 47, 1);
+  position: relative;
+}
+.whitebox {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.smoll_box {
+  max-width: 381px;
+  width: 100%;
+  height: 352px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  flex-direction: column;
+}
+.card_box {
+  max-width: 541px;
+  width: 100%;
+  height: 527px;
+  position: absolute;
+  position: relative;
+  top: 20%;
+  left: 50%;
+  display: flex;
+}
+.first_card_box {
+  max-width: 447px;
+  width: 100%;
+  height: 245px;
+  position: absolute;
+  right: 25%;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+
+  background: linear-gradient(
+    rgba(99, 72, 254, 1),
+    rgba(213, 58, 255, 1),
+    rgba(255, 131, 74, 1),
+    rgba(99, 72, 254, 1),
+    rgba(99, 72, 254, 1)
+  );
+}
+.oval_div {
+  width: 100%;
+  height: 47px;
+  display: flex;
+  margin-left: 15%;
+  align-items: center;
+  gap: 10px;
+  position: absolute;
+  top: 10%;
+}
+.oval1_div {
+  width: 46px;
+  height: 47px;
+  background-color: white;
+  border-radius: 100%;
+}
+.oval_child {
+  width: 21px;
+  height: 21px;
+  border-radius: 50%;
+  border: 2px solid white;
+}
+.number_box {
+  width: 100%;
+  height: 36px;
+  max-width: 372px;
+}
+.number_box input {
+  width: 100%;
+  max-width: 372px;
+  background: transparent;
+  border: none;
+  font-size: 35px;
+  outline: none;
+}
+input[type="number"] {
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+.second_card_box {
+  max-width: 447px;
+  width: 100%;
+  height: 245px;
+
+  position: absolute;
+  bottom: 0%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+  background-color: rgba(210, 211, 217, 1);
+}
+.black_box {
+  max-width: 447px;
+  width: 100%;
+  background-color: black;
+  height: 54px;
+}
+.grey_box {
+  max-width: 361px;
+  width: 100%;
+  height: 54px;
+  background-color: grey;
+  border: none;
+  outline: none;
+}
+.jane_div {
+  max-width: 383px;
+  height: 18px;
+  width: 100%;
+  position: absolute;
+  bottom: 15%;
+  background: transparent;
+  border: none;
+  outline: none;
+}
+.text_div {
+  max-width: 351px;
+  height: 45px;
+  border: 2px solid green;
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  color: rgba(33, 9, 47, 0.3);
+  padding: 5%;
+  border-radius: 10px;
+  outline: auto;
+  border: none;
+}
+.name_div {
+  width: 100%;
+  padding-left: 5%;
+  font-size: 12px;
+}
+.two_box {
+  max-width: 351px;
+  width: 100%;
+  height: 69px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+.date_box {
+  max-width: 170px;
+  height: 69px;
+  width: 100%;
+
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.age_box {
+  max-width: 170px;
+  height: 69px;
+  width: 100%;
+
+  border-radius: 10px;
+}
+
+.last_box {
+  max-width: 351px;
+  width: 100%;
+  height: 53px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background-color: rgba(33, 9, 47, 1);
+}
+.conf_box {
+  color: white;
+  font-size: 18px;
+}
+.conf_box:hover {
+  cursor: pointer;
+}
+.input_box {
+  max-width: 80px;
+  width: 100%;
+  height: 49px;
+  border-radius: 10px;
+}
+@media (max-width: 1300px) {
+  .main_div {
+  }
+}
